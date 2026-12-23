@@ -34,4 +34,6 @@ scene's room, so there is no leaderboard and no ropes on other players)
 - `assets/models/solid.glb` holds the towers as colliders. They keep the camera out; `swinger.ts` keeps the player out.
 - `npm run assets` after a change to `city.ts` or a pose; `npm run assets -- models` skips the sounds, which need `lame`.
 - `node tools/client.mjs` drives a headless Chrome; its first lines say how.
+- The main file is `bin/swingline.js`, not `bin/index.js`: whenever the Creator Hub's editor starts it writes its own empty script to
+  `bin/index.js`, and a publish at that moment uploads the empty one.
 - `WORKAROUND(name)` in the code: see `WORKAROUNDS.md` in marble-run.

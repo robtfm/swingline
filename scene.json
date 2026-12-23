@@ -10,7 +10,7 @@
     "name": "",
     "email": ""
   },
-  "main": "bin/index.js",
+  "main": "bin/swingline.js",
   "tags": [
     "game"
   ],

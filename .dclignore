@@ -8,3 +8,5 @@ tsconfig.json
 *.ts
 *.tsx
 *.md
+bin/index.js
+bin/index.js.map
